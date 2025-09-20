@@ -1,0 +1,42 @@
+/*
+top-вверх
+bottom-низ
+left- лево
+right-право 
+*/
+
+.first_span {
+  border-width: 5px;
+  border-style: dashed;
+  border-color: red;
+  border: 3px solid blue;
+}
+
+.second_span {
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-left-color: green;
+  border-right: 2px solid red;
+}
+
+.tri_span {
+  border: 5px solid purple;
+  border-bottom-left-radius: 5px;
+}
+
+.four {
+  text-align: center;
+  background-color: cornflowerblue;
+  border-radius: 5px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.first_span:hover {
+  background-color: chocolate;
+}
+
+.first_span:focus {
+  outline: none;
+  background-color: rgb(30, 210, 126);
+}
